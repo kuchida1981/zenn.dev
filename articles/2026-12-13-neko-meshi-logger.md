@@ -3,7 +3,7 @@ title: "猫に二度ごはんをあげないために、冷蔵庫に M5Stack Cor
 emoji: "🐈"
 type: "tech"
 topics: ["m5stack", "esp32", "n8n", "claudecode", "platformio"]
-published: false
+published: true
 ---
 
 # はじめに
